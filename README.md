@@ -1,4 +1,4 @@
-# Agenda de Contatos — Entrega 1
+# Contatos — Entrega 1
 
 Aplicação de console em Dart para gerenciar contatos.
 
