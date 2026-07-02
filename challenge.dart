@@ -59,7 +59,7 @@ void main() {
             encontrados++;
           }
 
-          temUsuario(encontrados);
+          temContato(encontrados);
           break;
         }
 
@@ -70,7 +70,7 @@ void main() {
           String? nomeBusca = stdin.readLineSync();
           limparConsole();
 
-          stdout.writeln("Usuários : \n");
+          stdout.writeln("Contatos : \n");
           int encontrados = 0;
           for (int i = 0; i < nomes.length; i++) {
             if (nomes[i].toLowerCase().contains(nomeBusca!.toLowerCase())) {
@@ -82,7 +82,7 @@ void main() {
               encontrados++;
             }
           }
-          temUsuario(encontrados);
+          temContato(encontrados);
         }
 
       case "4":
@@ -240,7 +240,7 @@ String validaNome(String? text) {
   }
 }
 
-void temUsuario(quantia) {
+void temContato(quantia) {
   if (quantia == 0) {
     limparConsole();
     stdout.writeln("Nenhum contato encontrado.\n");
