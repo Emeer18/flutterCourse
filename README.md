@@ -1,4 +1,4 @@
-# Contatos — Entrega 1
+# Contatos — Entrega 1 e 2
 
 Aplicação de console em Dart para gerenciar contatos.
 
